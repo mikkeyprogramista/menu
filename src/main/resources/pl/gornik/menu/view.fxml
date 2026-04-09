@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Group?>
+<?import javafx.scene.control.ColorPicker?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane fx:id="pane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pl.gornik.menu.Controller">
+   <children>
+      <MenuBar layoutX="14.0" layoutY="2.0" prefHeight="25.0" prefWidth="576.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+        <menus>
+          <Menu mnemonicParsing="false" text="File">
+            <items>
+              <MenuItem fx:id="menuClose" mnemonicParsing="false" text="Close" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Tools">
+            <items>
+                  <MenuItem fx:id="menuImage" mnemonicParsing="false" text="Image" />
+                  <MenuItem fx:id="menuColor" mnemonicParsing="false" text="Color" />
+                  <MenuItem fx:id="menuText" mnemonicParsing="false" text="Text" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Help">
+            <items>
+              <MenuItem fx:id="menuAbout" mnemonicParsing="false" text="About" />
+            </items>
+          </Menu>
+        </menus>
+      </MenuBar>
+      <Group fx:id="groupImage" layoutY="40.0">
+         <children>
+            <ImageView fitHeight="320.0" fitWidth="560.0" layoutX="20.0" layoutY="20.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../pluto.jpg" />
+               </image>
+            </ImageView>
+         </children>
+      </Group>
+      <Group fx:id="groupColor" layoutY="40.0">
+         <children>
+            <ColorPicker layoutX="20.0" layoutY="20.0" />
+         </children>
+      </Group>
+      <Group fx:id="groupText" layoutY="40.0" />
+      <Group fx:id="groupAbout" layoutY="40.0" />
+   </children>
+</AnchorPane>
